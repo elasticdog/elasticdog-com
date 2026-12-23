@@ -64,8 +64,7 @@ plugins:
       theme:
         light: github-light
         dark: github-dark
-      keepBackground: false
-    order: 20
+    order: 60
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
@@ -124,6 +123,13 @@ plugins:
       display: all
   - source: "@quartz-community/alias-redirects"
     enabled: true
+  - source: "@quartz-community/short-permalinks"
+    enabled: true
+    options:
+      optIn: true
+    layout:
+      position: beforeBody
+      priority: 25
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
@@ -266,12 +272,12 @@ layout:
     folder:
       exclude:
         - reader-mode
-      positions:
-        right: []
+        - graph
+        - backlinks
     tag:
       exclude:
         - reader-mode
-      positions:
-        right: []
+        - graph
+        - backlinks
     canvas: {}
     bases: {}
